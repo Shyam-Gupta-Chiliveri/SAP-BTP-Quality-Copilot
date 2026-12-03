@@ -1,6 +1,6 @@
 # SAP Business AI Architect Workbench, with a live Quality Copilot on CAP
 
-**Live demo:** https://quality.138.2.179.154.sslip.io
+**Live demo:** https://shyam-gupta-chiliveri.github.io/SAP-BTP-Quality-Copilot/
 
 A workspace for the SAP Business AI architect's job, built on the **SAP Cloud Application Programming Model (CAP)**.
 It runs one engagement from Phase 0 to a governed AI use case:

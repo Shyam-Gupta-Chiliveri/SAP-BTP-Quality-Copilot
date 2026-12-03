@@ -1,4 +1,4 @@
-# Live demo on a single-node k3s cluster (Oracle Cloud Always Free, Frankfurt).
+# Old cluster manifest. The live demo is GitHub Pages.
 # Image is built on the node and imported into containerd, so no registry is needed.
 # GROQ_API_KEY comes from the existing "groq" secret; it is optional.
 apiVersion: apps/v1
